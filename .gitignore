@@ -1,0 +1,15 @@
+# Arduino / build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+.pio/
+.vscode/
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+# Secrets (never commit)
+secrets.h
+*.env
