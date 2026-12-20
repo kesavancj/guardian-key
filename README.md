@@ -10,10 +10,6 @@ GPS fix, packs its coordinates into a small LoRa packet and sends it, directly o
 a monitoring station. The station prints the location with a Google Maps link and sends an acknowledgement
 back, so the LED on the keychain tells the user that the SOS was received.
 
-> Mini-project, B.E. Electronics and Communication Engineering, K.L.N. College of Engineering (May 2025).
-> Accepted for oral presentation at **INNOVATE 2026**, the International Conference on AI-Driven Intelligent
-> Systems and Sustainable Engineering Technologies.
-
 ---
 
 ## Contents
@@ -27,7 +23,6 @@ back, so the LED on the keychain tells the user that the SOS was received.
 - [Repository layout](#repository-layout)
 - [Getting started](#getting-started)
 - [Roadmap](#roadmap)
-- [Team and credits](#team-and-credits)
 
 ## Why it exists
 
@@ -59,7 +54,6 @@ infrastructure altogether.
 
 ![Block diagram](diagrams/02-block-diagram.svg)
 
-Deeper dives: [architecture](docs/architecture.md) · [protocol](docs/protocol.md) · [firmware](docs/firmware.md).
 
 ## Hardware
 
@@ -73,7 +67,6 @@ Deeper dives: [architecture](docs/architecture.md) · [protocol](docs/protocol.m
 | Slide switch + LED + 220 Ω | Power control and ACK indicator | GPIO4 |
 | ESP32 Dev module + RA-01 | Receiver and relay nodes | SPI + USB serial |
 
-Full bill of materials, pin tables and assembly notes: [docs/hardware.md](docs/hardware.md).
 
 | Transmitter prototype | Receiver prototype |
 |:---:|:---:|
@@ -112,7 +105,6 @@ multi-hop latency (+5–6 s per hop), and battery life. Mesh behaviour is demons
 not by a measured multi-node trial. The [mesh and latency figure](diagrams/07-mesh-topology-latency.svg)
 is an estimate built from the report's numbers.
 
-Full discussion: [docs/results.md](docs/results.md).
 
 ## Repository layout
 
@@ -158,18 +150,8 @@ python3 tools/lora_airtime.py          # optional: see packet time-on-air
 
 ## Roadmap
 
-Planned in the report: AES encryption of SOS packets, mesh trials across forests, hills and built-up
+Planned in the future: AES encryption of SOS packets, mesh trials across forests, hills and built-up
 areas, a responder app with map view, a vibration motor for tactile feedback, and integration with
-emergency-response systems. Extra ideas (physical SOS button, battery-level reporting, duplicate
-suppression in the receiver, a custom PCB) are in [docs/future-work.md](docs/future-work.md).
+emergency-response systems. 
 
-## Team and credits
-
-Project team: **Kesavan C J**, **Kaleeswaran R**, **Keerthivasan R**, Department of ECE,
-K.L.N. College of Engineering, Pottapalayam (affiliated to Anna University, Chennai).
-Supervisor: **Dr. V. Kejalakshmi**, Professor and Head of Department, ECE.
-
-Sustainable Development Goals addressed: SDG 3, 5, 9, 10, 11, 17.
-
-Released under the [MIT License](LICENSE). The full project report is in
-[`docs/`](docs/Guardian-Key-Mini-Project-Report.pdf).
+Released under the [MIT License](LICENSE). 
